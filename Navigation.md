@@ -1,6 +1,6 @@
 The application currently consists of 3 different UI elements:
 
-* The file panes
+* [The file panes](https://github.com/Bios-Marcel/organiza/wiki/File-panes)
 * The global input field
 * The terminal
 
