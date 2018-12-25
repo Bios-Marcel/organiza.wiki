@@ -1,1 +1,0 @@
-A file pane is the UI element that contains the a view onto the file hierarchy. There is always at least one file pane. File panes can be added via `Ctrl+Shift+N` and removed via `Ctrl+Shift+D`. When removing a file pane, it always removes the one that currently has focus. If no file pane has focus, nothing will happen.
