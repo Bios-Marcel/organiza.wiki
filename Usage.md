@@ -18,7 +18,7 @@ Deleting files is done via the `Delete` key. By default this moves the files int
 
 ## Moving files
 
-TODO
+You can move a file or folder by hitting `<Ctrl>M`. If you preprend a `/` in the beginning of the new path, it will be an absolute path, otherwise the path will be relative. In case that any folders do not exist, they will automatically be created.
 
 ## Linking files
 
@@ -26,7 +26,9 @@ TODO
 
 ## File panes
 
-Since Organiza is a multi-pane filebrowser, you can create as many file panes as you want to. Simply hit `<Ctrl><Shift>N` to create a new filepane. If you want to delete your currently focused filepane, hit `<Ctrl><Shift>D`.
+Since Organiza is a multi-pane filebrowser, you can create as many file panes as you want to. Simply hit `<Ctrl><Shift>N` to create a new filepane. If you want the new filepane to have the same directory as the previous one, use `<Ctrl><Shift><Alt>N` instead.
+
+If you want to delete your currently focused filepane, hit `<Ctrl><Shift>D`.
 
 ## The terminal
 
