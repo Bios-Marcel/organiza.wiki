@@ -2,10 +2,12 @@
 
 Make sure you have the following dependencies installed:
 
-* `vte-2.9.1`
+* vte-2.9.1
 * GTK3+
 * GLIB2
 * gio2
+
+Besides `vte`, most of those should already be installed on most Linux distributions. It might happen that your distribution only has outdated packages though.
 
 ## System integration
 
