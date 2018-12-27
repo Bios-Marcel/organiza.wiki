@@ -6,6 +6,8 @@ Navigation is done via the arrow keys, the `Left` and `Right` arrow keys are for
 
 Alternatively to using the `Left` and `Right` keys for leaving and entering folders, you can also use `Backspace` or `Mouse Button 4` for leaving and `Double Left Click`, `Spacebar` or `Enter` for entering a folder.
 
+Additional to moving the selection manually, you can also search for a name. There are two different name search behaviours. The first one activates as soon as you start typing and doesn't support whitespace characters and such. The second on is the original search feature of the `TreeView` component in GTK, you can activate it via `<Ctrl>F`.
+
 ## Creating files and folders
 
 There is only one shortcut for creating files and folders, that is `<Ctrl>W`, which stands for `Write`.
