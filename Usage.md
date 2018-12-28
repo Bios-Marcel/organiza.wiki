@@ -35,3 +35,5 @@ If you want to delete your currently focused filepane, hit `<Ctrl><Shift>D`.
 ## The terminal
 
 At the bottom of the application, there is a terminal, you can use it for whatever you want. You can synchronize the working directory of your currently focused filepane with the terminals workingdirectoy by hitting `<Ctrl>S` followed by `Enter`, which stands for `Synchronize`.
+
+Like in most terminals, you can use `<Ctrl><Shift>C` for copying and `<Ctrl><Shift>V` for pasting.
