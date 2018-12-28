@@ -11,7 +11,7 @@ Besides `vte`, most of those should already be installed on most Linux distribut
 
 ## System integration
 
-Currently this isn't possible, all you can do is launch the executable.
+Currently this isn't possible unless you compile it yourself, otherwise all you can do is launch the executable.
 
 1. Make it executable
   ```
